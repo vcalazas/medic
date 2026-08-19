@@ -1,0 +1,9 @@
+{
+    "name": "agenda-saude-api",
+    "description": "API PHP da plataforma Agenda Saúde",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-pdo_pgsql": "*"
+    }
+}
